@@ -1,6 +1,9 @@
 ﻿
 # 🏛️ Parnassos (Parlasan) Antik Kenti ve Arkeoloji Arşivi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 **Parnassos Antik Kenti (Parlasan / Değirmenyolu)** hakkında yapılmış tüm arkeolojik, tarihi ve kültürel araştırmaları bir araya getirmeyi amaçlayan kapsamlı ve açık kaynaklı dijital hafıza projesi.
 
 Bu repo, Şereflikoçhisar'ın saklı kalmış tarihi mirasını korumak, akademik verileri derlemek ve Parnassos'un antik "Kutsal Hacı Yolu" üzerindeki stratejik önemini dijital dünyaya taşımak için oluşturulmuştur.
